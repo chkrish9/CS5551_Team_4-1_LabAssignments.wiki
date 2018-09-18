@@ -40,15 +40,15 @@ https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/tree/master/Lab_1
 
 ## Code Quality : 
 
-**login.js : **
+**login.js :**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/login_page_jslint.PNG "")
 
-**home.js : **
+**home.js :**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/home_page_jslint.PNG "")
 
-**maps.js : **
+**maps.js :**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/maps_page_jslint.PNG "")
 
