@@ -34,37 +34,76 @@ For creating Mashup web application we used multiple APIs, one is Google Knowled
 
 https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/tree/master/Lab_1
 
+## Milestones : 
 
-**1. Login Page:**
+**Mile stone 1 :**
 
-** HTML Page :**
+1. Login.
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Web_Login.PNG "Login Page")
-
-** Login Code :** 
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/code_login.PNG "Llgin js")
-
-On load of the login module, we initiate the facebook and google module. Then when the user clicks on google or facebook, we are making oAuth request for a sign in. if the user is valid then it will return the user details like (name, email, image etc.,). Then we are storing the values in local storage. If the user tries the register via the registration page we do validation check and then we store it in local storage. When the user clicks on the logout we are removing the data from local storage. 
-
-** HTML Page :**
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Web_Home.PNG "Home Page")
-
-** Home Code :** 
-
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/code_home.PNG "Home js")
-
-In the Home
-
+2. Registration.
  
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Burndown-chart-1.PNG "M1")
 
+**Mile stone 2 :**
 
+1. Home.
+
+2. About.
+
+3. Contact.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Burndown-chart-2.PNG "M2")
+
+**Mile stone 3 :**
+
+1. Profile.
+
+2. Maps.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Burndown-chart-3.PNG "M3")
+
+## Contribution : 
+
+### Murali : 
+
+**Module worked :**
+
+1.Login.
+
+2.Home.
+
+3.Maps.
+
+4.Profile.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Murali.PNG "")
+
+### Rupesh : 
+
+**Module worked :**
+
+1.Registration.
+
+2.About.
+
+3.Contact.
+
+4.Login.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Rupesh.PNG "")
+
+## Refernces: 
+
+https://developers.google.com/knowledge-graph/
+
+https://developer.mapquest.com/user/me/apps
+
+https://developers.google.com/identity/protocols/OAuth2UserAgent
 
 
 ## Conclusion:
 
-In this ICP, I learned about Android flow, different layout in Android and how to call explicit intent from one activity. I also learned how to make an API request from Activity.
+In this lab, we learned about how zenhub works, how to call external APIs using $hhtp and Bootstrap framework for responsive design. 
 
 ***
 
