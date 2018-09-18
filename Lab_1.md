@@ -34,6 +34,24 @@ For creating Mashup web application we used multiple APIs, one is Google Knowled
 
 https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/tree/master/Lab_1
 
+## UML diagram for School library.
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/UML.jpg "")
+
+## Code Quality : 
+
+**login.js : **
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/login_page_jslint.PNG "")
+
+**home.js : **
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/home_page_jslint.PNG "")
+
+**maps.js : **
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/maps_page_jslint.PNG "")
+
 ## Milestones : 
 
 **Mile stone 1 :**
