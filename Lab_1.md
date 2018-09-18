@@ -116,13 +116,13 @@ On load of the login module, we initiate the facebook and google modules. Then w
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/code_home.PNG "")
 
-In home module, when the user clicks on the search after enetering the input, We are making an http get request to the Google knowledge graph API and if the result found then we are updating the data. If the results not found we are displaying the No data found message. When the user want to upload profile image in the user details page, on change of the file input we are calling the imageUpload() method to read the data using FileReader and attach the image to the loggedIn user object and then store it in local storage. When the user try to update the name or password, we are calling updateUser() method to find the logged in user form the users object which is stored in local storage and then we update the details and set back to the local storage.
+In the home module, when the user clicks on the search after entering the input, We are making an HTTP get a request to the Google knowledge graph API and if the result found then we are updating the data. If the results not found we are displaying the No data found the message. When the user wants to upload profile image in the user details page, on change of the file input we are calling the imageUpload() method to read the data using FileReader and attach the image to the loggedIn user object and then store it in local storage. When the user tries to update the name or password, we are calling updateUser() method to find the logged in user form the user's object which is stored in local storage and then we update the details and set back to the local storage.
 
 **maps.js :**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/code_maps.PNG "")
 
-In the Maps module, On page init we are calling the mapInit() method to initialze the google maps and set the default location. When the user enter place and click on search, then it will call searchPlace() method in which we make a http get request to Mapquest API to get the Geo location of the place. Once we the location details we update the google maps and move the marker to that location.  
+In the Maps module, On page init we are calling the mapInit() method to initialize the google maps and set the default location. When the user enters the place and clicks on search, then it will call searchPlace() method in which we make an HTTP get a request to Mapquest API to get the Geolocation of the place. Once we the location details we update the google maps and move the marker to that location.  
 
 ## Code Quality : 
 
@@ -144,7 +144,7 @@ In the Maps module, On page init we are calling the mapInit() method to initialz
 
 ## Milestones : 
 
-**Mile stone 1 :**
+**Milestone 1:**
 
 1. Login.
 
@@ -152,7 +152,7 @@ In the Maps module, On page init we are calling the mapInit() method to initialz
  
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Burndown-chart-1.PNG "M1")
 
-**Mile stone 2 :**
+**Milestone 2:**
 
 1. Home.
 
@@ -162,7 +162,7 @@ In the Maps module, On page init we are calling the mapInit() method to initialz
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_1/documentation/Burndown-chart-2.PNG "M2")
 
-**Mile stone 3 :**
+**Milestone 3:**
 
 1. Profile.
 
@@ -174,7 +174,7 @@ In the Maps module, On page init we are calling the mapInit() method to initialz
 
 ### Murali : 
 
-**Module worked :**
+**Modules worked :**
 
 1.Login.
 
@@ -188,7 +188,7 @@ In the Maps module, On page init we are calling the mapInit() method to initialz
 
 ### Rupesh : 
 
-**Module worked :**
+**Modules worked :**
 
 1.Registration.
 
