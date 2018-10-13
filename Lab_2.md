@@ -52,7 +52,7 @@
 
 ## Wiki url : 
 
-https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/tree/master/Lab_2
+https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/wiki/Lab_2
 
 ## Source code : 
 
