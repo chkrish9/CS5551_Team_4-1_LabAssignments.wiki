@@ -106,6 +106,68 @@ https://youtu.be/VjUM6WVWTMs
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Ionic_VideoSearch.jpeg "")
 
+## Code Explanation:
+
+### Task 1: 
+
+**1. Login:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Android_Code_Login.PNG "")
+
+**2. Register:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/2.Android_Code_Register.PNG "")
+
+**3. Home Observable:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/3.Android_Code_Home_Observable.PNG "")
+
+**4. Home Camera:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Android_Code_Home_Camera.PNG "")
+
+**5. Results:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/5.Android_Code_Home_Result.PNG "")
+
+**6. Saving User details:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/7.Android_Code_User_Save.PNG "")
+
+**7. Get User details:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/6.Android_Code_User_GetUser.PNG "")
+
+### Task 2:
+
+**1. Login Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Ionic_Code_Login.PNG "")
+
+**2. Register Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/2.Ionic_Code_Register.PNG "")
+
+**3. Home Page:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/3.Ionic_Code_Home.PNG "")
+
+**4. QR Code:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Ionic_Code_QrCode.PNG "")
+
+**5. QR Code display:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/5.Ionic_Code_Qrcode_display.PNG "")
+
+**6. Video Search:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Ionic_VideoSearch.jpeg "")
+
+**7. Test Cases:**
+
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Ionic_Test_Cases.PNG "")
+
 ## Zenhub :
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Zenhub.PNG "")
@@ -192,7 +254,7 @@ https://youtu.be/VjUM6WVWTMs
 
 ### Tejaswi: (Joined Team recently)
 
-**Modules worked :**
+**Modules worked:**
 
 **Task 2:**
 
