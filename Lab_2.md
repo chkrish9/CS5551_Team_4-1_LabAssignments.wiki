@@ -162,7 +162,7 @@ https://youtu.be/VjUM6WVWTMs
 
 **6. Video Search:**
 
-![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Ionic_VideoSearch.jpeg "")
+![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/6.Ionic_Code_VideoSearch.PNG "")
 
 **7. Test Cases:**
 
