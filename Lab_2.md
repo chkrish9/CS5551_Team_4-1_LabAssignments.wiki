@@ -88,7 +88,7 @@ https://youtu.be/VjUM6WVWTMs
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Android_Userdetails.jpeg "")
 
-### Task 1: 
+### Task 2: 
 
 **1. Login:**
 
