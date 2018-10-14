@@ -114,29 +114,44 @@ https://youtu.be/VjUM6WVWTMs
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Android_Code_Login.PNG "")
 
+In this login page, we used SignInWithEmailAndPassword in FirebaseAuth and passing email, password to it. Once it is a success we are navigating to the home page else we are displaying the error.
+
 **2. Register:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/2.Android_Code_Register.PNG "")
+
+In this register page, we used CreateUserWithEmailAndPassword in FirebaseAuth and passing email, password to it. Once it is a success we are navigating to the login page.
 
 **3. Home Observable:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/3.Android_Code_Home_Observable.PNG "")
 
+In this homepage, inside on create method we are creating observable which will call after taking the photo. In this observable, we are setting classifier as default so that it will analyze all the images.    
+
 **4. Home Camera:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Android_Code_Home_Camera.PNG "")
+
+After taking the photo, we are saving the photo inside local storage. After that, we are calling the getResults method in which we subscribe to the observable. Once we subscribe the observable inside the oncreate method will call in this we are converting the image into the input stream then we are calling IBM Watson vision API. 
 
 **5. Results:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/5.Android_Code_Home_Result.PNG "")
 
+In the OnSuccess method of subscribe method, we are taking that results then we are iterating them and displaying inside label.
+
 **6. Saving User details:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/7.Android_Code_User_Save.PNG "")
 
+In Save method, we are taking the user details then we are setting the value inside Firebase User details instance.
+
+
 **7. Get User details:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/6.Android_Code_User_GetUser.PNG "")
+
+In on Create method, we are querying the results of user details and filling the inputs.
 
 ### Task 2:
 
@@ -144,29 +159,39 @@ https://youtu.be/VjUM6WVWTMs
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Ionic_Code_Login.PNG "")
 
+In this login page, we used SignInWithEmailAndPassword in FirebaseAuth and passing email, password to it. Once it is a success we are navigating to the home page else we are displaying the error.
+
 **2. Register Page:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/2.Ionic_Code_Register.PNG "")
+
+In this register page, we used CreateUserWithEmailAndPassword in FirebaseAuth and passing email, password to it. Once it is a success we are navigating to the login page.
 
 **3. Home Page:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/3.Ionic_Code_Home.PNG "")
 
+In take photo method, we are taking the image and saving the image inside firebase storage. After successfully store then we are getting that download URL and passing it to the getResult method by passing download URL. In this getResult method, we are passing the download URL to Azure Face API and getting the results(Gender and age). Once we got the results we are displaying the results. 
+
 **4. QR Code:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/4.Ionic_Code_QrCode.PNG "")
 
-**5. QR Code display:**
-
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/5.Ionic_Code_Qrcode_display.PNG "")
 
-**6. Video Search:**
+In generate code method, we are taking the input values and set to scanned code. This scanned code is passed to an ngx-qrcode component which will display the method. In the Scan code method, we are taking the result from the barcode scanner and display the result.  
+
+**5. Video Search:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/6.Ionic_Code_VideoSearch.PNG "")
 
-**7. Test Cases:**
+In this search method, we are taking the inputted value and call the youtube API. Once we got the result, we are storing the results inside results which will iterate in HTML. Once the user clicks on any image then we are calling the playVideo method with videoId. In this method, we are using Cordova youtube plugin to play the video. 
+
+**6. Test Cases:**
 
 ![alt text](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_2/documentation/1.Ionic_Test_Cases.PNG "")
+
+We wrote test cases for all the pages Login, Home, QrCode, video search and App pages. Total 5 test cases which are successfully executed.
 
 ## Zenhub :
 
