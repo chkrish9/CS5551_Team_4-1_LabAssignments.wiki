@@ -19,9 +19,29 @@ Designing a Todo application using mean stack and deploying in heroku
 
 # Modules:
 1.Get ToDo
+
 2.Delete ToDo
+
 3.Add ToDo
+
 4.Update ToDo
+
+# Video ULR:
+
+https://drive.google.com/open?id=17MxZDawrsTeZuQb00vbKi5q_ktN0pDcQ
+
+# Source Code:
+
+https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/tree/master/Lab_3
+
+# WIKI:
+
+https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/wiki/Lab_3
+
+# Heroku Link:
+
+https://ghoulish-cat-50892.herokuapp.com/
+
 
 # Output:
 
