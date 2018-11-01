@@ -46,3 +46,15 @@ Designing a Todo application using mean stack
 ### Tejaswi Ayyadapu(get , Delete ToDo implementation)
 
 ![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Teju.PNG)
+
+# References
+
+https://socket.io/get-started/chat
+
+# Milestone
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Burndown.PNG)
+
+# Zenhub:
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Zenhub.PNG)
