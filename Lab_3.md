@@ -18,3 +18,29 @@
 Designing a Todo application using mean stack 
 
 # Modules:
+1.Get ToDo
+2.Delete ToDo
+3.Add ToDo
+4.Update ToDo
+
+Output:
+ Adding the task to the respective user
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Screen1.PNG)
+
+Updating the task to respective user
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Screen2.PNG)
+
+Contribution:
+
+Murali Krishna sai(socket.io implementation- retrieving the message from server side)
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Murali.PNG)
+
+Rupesh Sai (Add , update ToDo implementation)
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Rupesh.PNG)
+
+Tejaswi Ayyadapu(get , Delete ToDo implementation)
+
+![](https://github.com/chkrish9/CS5551_Team_4-1_LabAssignments/blob/master/Lab_3/documentation/Teju.PNG)
