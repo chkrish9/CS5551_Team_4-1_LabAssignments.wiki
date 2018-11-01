@@ -15,7 +15,7 @@
 
 # Objective:
 
-Designing a Todo application using mean stack 
+Designing a Todo application using mean stack and deploying in heroku
 
 # Modules:
 1.Get ToDo
